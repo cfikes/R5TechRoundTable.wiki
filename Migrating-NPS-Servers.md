@@ -1,4 +1,4 @@
-# NPS Migration 
+# NPS Migration Steps
 
 1. Logon to your source NPS server
 2. Open the NPS admin console
